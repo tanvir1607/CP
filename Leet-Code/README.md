@@ -23,4 +23,11 @@
             </a>
             ⭐
         </li>
+        <li>
+            <a href="https://leetcode.com/problems/sort-array-by-parity/description/?envType=problem-list-v2&envId=two-pointers"
+            >
+                905. Sort Array By Parity
+            </a>
+            ⭐
+        </li>
     </ol>
