@@ -9,4 +9,11 @@
             </a>
             ⭐
         </li>
+        <li>
+            <a href="https://leetcode.com/problems/remove-element/description/?envType=problem-list-v2&envId=two-pointers"
+            >
+                27. Remove Element
+            </a>
+            ⭐
+        </li>
     </ol>
