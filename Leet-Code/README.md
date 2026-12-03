@@ -31,6 +31,13 @@
             ⭐
         </li>
         <li>
+            <a href="https://leetcode.com/problems/count-binary-substrings/description/?envType=problem-list-v2&envId=two-pointers"
+            >
+                696. Count Binary Substrings
+            </a>
+            ⭐
+        </li>
+        <li>
             <a href="https://leetcode.com/problems/merge-sorted-array/description/?envType=problem-list-v2&envId=two-pointers"
             >
                 88. Merge Sorted Array
