@@ -7,5 +7,6 @@
             >
                 26. Remove Duplicates from Sorted Array
             </a>
+            ⭐
         </li>
     </ol>
